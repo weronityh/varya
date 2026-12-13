@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Айда! — Тесты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <header>
+      <h1>СЕРИАЛ «АЙДА!»</h1>
+    </header>
+
+    <marquee>★ Проверь, насколько хорошо ты знаешь «АЙДА!» ★</marquee>
+
+    <nav>
+      <a href="glavnaya.html">Главная</a>
+      <a href="inf1.html">О фильме</a>
+      <a href="inf2.html">Тесты</a>
+      <a href="sozdatel.html">О создателе</a>
+    </nav>
+
+    <div class="content">
+      <h2>Тест №1: Лёгкий уровень (базовые факты и главные герои)</h2>
+      <form id="quiz1" class="quiz-box">
+        <div class="question">
+          <p>1. В какой город переезжает главный герой Гриша Хрипунов вместе со своей семьёй в начале истории?</p>
+          <label><input type="radio" name="q1" value="0"> А) Москва</label>
+          <label><input type="radio" name="q1" value="1"> Б) Казань</label>
+          <label><input type="radio" name="q1" value="0"> В) Волгоград</label>
+          <label><input type="radio" name="q1" value="0"> Г) Ленинград</label>
+        </div>
+
+        <div class="question">
+          <p>2. Как называется молодёжная группировка, в которую втягивают Гришу?</p>
+          <label><input type="radio" name="q2" value="0"> А) «Универсам»</label>
+          <label><input type="radio" name="q2" value="0"> Б) «Хади Такташ»</label>
+          <label><input type="radio" name="q2" value="1"> В) «Тяп-ляп»</label>
+          <label><input type="radio" name="q2" value="0"> Г) «Жилка»</label>
+        </div>
+
+        <div class="question">
+          <p>3. Кто исполнил роль полковника милиции Константина Никонова — начальника уголовного розыска, противостоящего банде?</p>
+          <label><input type="radio" name="q3" value="1"> А) Владимир Вдовиченков</label>
+          <label><input type="radio" name="q3" value="0"> Б) Алексей Серебряков</label>
+          <label><input type="radio" name="q3" value="0"> В) Никита Кологривый</label>
+          <label><input type="radio" name="q3" value="0"> Г) Даниил Воробьёв</label>
+        </div>
+
+        <button type="button" class="btn" onclick="checkQuiz('quiz1', 'res1', 3)">Узнать оценку за Тест №1</button>
+        <div id="res1" class="result"></div>
+      </form>
+
+
+      <h2>Тест №2: Средний уровень (детали сюжета и персонажи)</h2>
+      <form id="quiz2" class="quiz-box">
+        <div class="question">
+          <p>4. Кем по профессии был идеолог и лидер группировки Евгений Захаревич (Захар)?</p>
+          <label><input type="radio" name="q1" value="1"> А) Тренером по боксу</label>
+          <label><input type="radio" name="q1" value="0"> Б) Учителем истории</label>
+          <label><input type="radio" name="q1" value="0"> В) Врачом-психиатром</label>
+          <label><input type="radio" name="q1" value="0"> Г) Директором завода</label>
+        </div>
+
+        <div class="question">
+          <p>5. Из какого города семья Гриши Хрипунова переехала в Казань?</p>
+          <label><input type="radio" name="q2" value="0"> А) Из Саратова</label>
+          <label><input type="radio" name="q2" value="1"> Б) Из Волгограда</label>
+          <label><input type="radio" name="q2" value="0"> В) Из Самары</label>
+          <label><input type="radio" name="q2" value="0"> Г) Из Перми</label>
+        </div>
+
+        <div class="question">
+          <p>6. Кто из героев является «правой рукой» Жени Захаревича и отвечает за работу с молодёжью в группировке?</p>
+          <label><input type="radio" name="q3" value="1"> А) Сергей Рябин (Ряба)</label>
+          <label><input type="radio" name="q3" value="0"> Б) Риналь Шамсиев (Шама)</label>
+          <label><input type="radio" name="q3" value="0"> В) Костик Липман</label>
+          <label><input type="radio" name="q3" value="0"> Г) Старшак Паша</label>
+        </div>
+
+        <button type="button" class="btn" onclick="checkQuiz('quiz2', 'res2', 3)">Узнать оценку за Тест №2</button>
+        <div id="res2" class="result"></div>
+      </form>
+
+
+      <h2>Тест №3: Сложный уровень (создатели, прототипы и мелкие детали)</h2>
+      <form id="quiz3" class="quiz-box">
+        <div class="question">
+          <p>7. В каком году разворачиваются основные события первого сезона «Айда!»?</p>
+          <label><input type="radio" name="q1" value="0"> А) В 1974 году</label>
+          <label><input type="radio" name="q1" value="1"> Б) В 1978 году</label>
+          <label><input type="radio" name="q1" value="0"> В) В 1982 году</label>
+          <label><input type="radio" name="q1" value="0"> Г) В 1985 году</label>
+        </div>
+
+        <div class="question">
+          <p>8. Кто написал оригинальную музыку (выступил композитором) для проекта «Айда!»?</p>
+          <label><input type="radio" name="q2" value="0"> А) Игорь Матвиенко</label>
+          <label><input type="radio" name="q2" value="1"> Б) DJ Грув</label>
+          <label><input type="radio" name="q2" value="0"> В) Баста</label>
+          <label><input type="radio" name="q2" value="0"> Г) Антон Беляев</label>
+        </div>
+
+        <div class="question">
+          <p>9. Кто выступил главным консультантом сериала, принимавшим участие в реальном разгроме казанской ОПГ «Тяп-ляп» в 1970-х годах?</p>
+          <label><input type="radio" name="q3" value="1"> А) Бывший замминистра внутренних дел РФ Савелий Тесис</label>
+          <label><input type="radio" name="q3" value="0"> Б) Режиссёр Олег Асадулин</label>
+          <label><input type="radio" name="q3" value="0"> В) Сценарист Михаил Зубко</label>
+          <label><input type="radio" name="q3" value="0"> Г) Актёр Георгий Мартиросян</label>
+        </div>
+
+        <button type="button" class="btn" onclick="checkQuiz('quiz3', 'res3', 3)">Узнать оценку за Тест №3</button>
+        <div id="res3" class="result"></div>
+      </form>
+    </div>
+
+    <footer>© 2025. Проект по информатике.</footer>
+  </div>
+
+  <script>
+    function checkQuiz(formId, resultId, totalQuestions) {
+      const form = document.getElementById(formId);
+      const checked = form.querySelectorAll('input[type="radio"]:checked');
+      let score = 0;
+
+      checked.forEach(input => {
+        if (input.value === "1") {
+          score++;
+        }
+      });
+
+      const percent = (score / totalQuestions) * 100;
+      let grade = 2;
+      let comment = "Надо пересмотреть сериал!";
+
+      if (percent >= 85) {
+        grade = 5;
+        comment = "Отлично! Настоящий знаток!";
+      } else if (percent >= 65) {
+        grade = 4;
+        comment = "Хорошо! Почти всё правильно.";
+      } else if (percent >= 33) {
+        grade = 3;
+        comment = "Удовлетворительно, но можно лучше.";
+      }
+
+      const resBox = document.getElementById(resultId);
+      resBox.style.display = "block";
+      resBox.innerHTML = `Правильных ответов: ${score} из ${totalQuestions}. <br> Ваша оценка: ${grade} — ${comment}`;
+    }
+  </script>
+
+</body>
+</html>
